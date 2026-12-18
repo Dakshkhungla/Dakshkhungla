@@ -26,7 +26,9 @@ The part I care about is what happens when something fails: a transfer that must
 
 ## GitHub
 
-![Daksh's most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dakshkhungla&layout=compact&theme=default&hide_border=false&langs_count=10)
+![Daksh's most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dakshkhungla&layout=compact&theme=default&hide_border=false&langs_count=10&exclude_repo=Dynamic-Portfolio-Website-PHP,Master-ASP.NET,Razorpay-Integration-PHP)
+
+Language bytes across my public repos, leaving out three older repos whose bulk is bundled third-party assets.
 
 ![Daksh's GitHub streak](https://streak-stats.demolab.com/?user=Dakshkhungla&theme=default&hide_border=false)
 
