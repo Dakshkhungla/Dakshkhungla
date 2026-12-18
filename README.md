@@ -1,48 +1,35 @@
-<!--
-Daksh Khungla | Java Backend Engineer | Spring Boot | Microservices | Java | SQL | FinTech | dakshkhungla | Dakshkhungla
--->
+<!-- Daksh Khungla · Java backend developer · NSE mutual fund platform -->
 <head>
   <meta name="google-site-verification" content="FIRe-N3bKUcoSsmLxGIy8twEzgFiniu0Ub7jYKk_tpY" />
 </head>
 
+# Daksh Khungla
 
-## Hi 👋, I'm Daksh Khungla
+Java backend developer. I work on the NSE mutual fund platform at NJ Technologies (NJ Group) in Surat: the backend behind orders, transactions and NAV, in Java 17 and Spring Boot.
 
-**Java backend engineer** building and maintaining services on the **NSE Mutual Fund platform** at NJ Group, with **Java, Spring Boot, Spring MVC, microservices and SQL**.
+The part I care about is what happens when something fails: a transfer that must not debit twice, a message that arrives twice, a process that dies between two writes. [Safesettle](https://github.com/Dakshkhungla/safesettle) is where I work that out in public.
 
-I've spent the last year shipping production backend work in fintech, and I also build full-stack side projects with React. B.Tech in Information Technology from BVM, Anand.
+## Work
 
-## 🚀 Languages & Tools
+- **NJ Technologies (NJ Group)**, Surat, since January 2026, intern then full time: Java 17, Spring Boot, Spring MVC, Spring Security and JWT, SQL, on the NSE mutual fund platform.
+- **B.Tech, Information Technology**, Birla Vishvakarma Mahavidyalaya, Anand, 2026.
 
-- **Backend**: Java, Spring Boot, Spring MVC, Spring Security, JWT, Microservices, REST APIs
-- **Databases**: MySQL, MongoDB
-- **Frontend**: React.js, HTML, CSS, Bootstrap
-- **DevOps & Cloud**: AWS, Docker, Kubernetes, Jenkins, Git
-- **Also worked with**: Python, Django, Node.js, Express.js, TypeScript, C, C++
+## Projects
 
----
+**[Safesettle](https://github.com/Dakshkhungla/safesettle)** - a transfer engine built on one rule: every rupee debited is credited somewhere. One Postgres transaction per transfer, an outbox to Kafka, idempotency keys, and a chaos test that kills the database between the two legs. Java 17, Spring Boot, Postgres, Kafka, Redis.
 
-## 🎯 Languages Used in My Projects
+**[RateLimiter](https://github.com/Dakshkhungla/RateLimiter)** - Spring Boot with Bucket4j: 10 requests a second per IP, 429 after that, and a Python client that hammers it to show the limit holding.
 
-![Daksh's Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dakshkhungla&layout=compact&theme=default&hide_border=false "Most Used Languages")  
+**[spring-boilerplate](https://github.com/Dakshkhungla/spring-boilerplate)** - the Spring Boot starting point I copy when I begin a new project.
 
----
+**Arth AI** - a trading research platform I built for myself: Go API, React, Postgres, backtests on NSE bhavcopy data, paper trading only. Private repo.
 
-## 📊 GitHub Stats and Contributions
+## GitHub
 
-![Daksh's GitHub Streak](https://streak-stats.demolab.com/?user=Dakshkhungla&theme=default&hide_border=false "GitHub Streak")  
+![Daksh's most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dakshkhungla&layout=compact&theme=default&hide_border=false&langs_count=10)
 
----
+![Daksh's GitHub streak](https://streak-stats.demolab.com/?user=Dakshkhungla&theme=default&hide_border=false)
 
-## 🌐 Connect with Daksh Khungla
+## Elsewhere
 
-- [Portfolio](https://dakshkhungla.netlify.app/)  
-- [LinkedIn](https://www.linkedin.com/in/dakshkhungla)  
-- [Instagram](https://www.instagram.com/dakshkhungla/)
-- [Email](mailto:dakshahir481@gmail.com)  
-
----
-
-### ✨ Let's Collaborate and Build Something Amazing!
-
-⭐️ Star this profile to stay updated with my latest projects!
+[Portfolio](https://dakshkhungla.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/dakshkhungla/) · [dakshahir481@gmail.com](mailto:dakshahir481@gmail.com)
