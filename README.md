@@ -5,13 +5,13 @@
 
 # Daksh Khungla
 
-Java backend developer. I work on the NSE mutual fund platform at NJ Technologies (NJ Group) in Surat: the backend behind orders, transactions and NAV, in Java 17 and Spring Boot.
+Java backend developer. I work on the NSE mutual fund platform at NJ Technologies (NJ Group) in Surat: the backend behind orders, transactions and NAV, in Java and Spring Boot.
 
 The part I care about is what happens when something fails: a transfer that must not debit twice, a message that arrives twice, a process that dies between two writes. [Safesettle](https://github.com/Dakshkhungla/safesettle) is where I work that out in public.
 
 ## Work
 
-- **NJ Technologies (NJ Group)**, Surat, since January 2026, intern then full time: Java 17, Spring Boot, Spring MVC, Spring Security and JWT, SQL, on the NSE mutual fund platform.
+- **NJ Technologies (NJ Group)**, Surat, since January 2026, intern then full time: Java, Spring Boot, Spring MVC, Spring Security and JWT, SQL, on the NSE mutual fund platform.
 - **B.Tech, Information Technology**, Birla Vishvakarma Mahavidyalaya, Anand, 2026.
 
 ## Projects
